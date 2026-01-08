@@ -52,45 +52,13 @@ Me defino como un estudiante con **hambre de conocimiento**. Mi enfoque principa
   <tr>
     <td width="50%" valign="top">
       <h3 align="center">
-        <a href="https://github.com/jfrancisco-tech/Black-box-Integradora">📦 Black Box (IoT/iOS)</a>
-      </h3>
-      <p align="center">
-        <img src="https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white" />
-        <img src="https://img.shields.io/badge/IoT-Raspberry-C51A4A?style=flat-square" />
-      </p>
-      <p><strong>Sistema de Seguridad Inteligente.</strong> App nativa en iOS que monitorea temperatura, humedad y vibración en tiempo real. Permite apertura remota y gestión de alertas críticas.</p>
-      <p align="center">
-        <a href="https://github.com/jfrancisco-tech/Black-box-Integradora">
-          <img src="https://img.shields.io/badge/VER_CÓDIGO-black?style=for-the-badge&logo=github" />
-        </a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="center">
-        <a href="https://github.com/jfrancisco-tech/ProyectoCajaFuerte">🔐 Caja Fuerte (Hardware)</a>
-      </h3>
-      <p align="center">
-        <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white" />
-        <img src="https://img.shields.io/badge/ESP32-Electronics-E7352C?style=flat-square" />
-      </p>
-      <p><strong>Hardware físico de seguridad.</strong> Construcción real con validación biométrica/numérica, alarmas sonoras y sensores ambientales conectados a internet.</p>
-      <p align="center">
-        <a href="https://github.com/jfrancisco-tech/ProyectoCajaFuerte">
-          <img src="https://img.shields.io/badge/VER_CÓDIGO-black?style=for-the-badge&logo=github" />
-        </a>
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">
-        <a href="https://github.com/jfrancisco-tech/ANDROID-E-COMMERCE">🛒 Luxor E-Commerce</a>
+        <a href="https://github.com/jfrancisco-tech/ANDROID-E-COMMERCE">🛒 Luxor (Versión Android)</a>
       </h3>
       <p align="center">
         <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" />
         <img src="https://img.shields.io/badge/Android-Mobile-3DDC84?style=flat-square" />
       </p>
-      <p><strong>App nativa de compras.</strong> Flujo completo de compra/venta, carrito de compras, simulación de pagos, gestión de perfil y conexión a API REST.</p>
+      <p><strong>App Nativa Móvil.</strong> Flujo completo de E-Commerce con sincronización en tiempo real, carrito de compras y pasarela de pagos simulada.</p>
       <p align="center">
         <a href="https://github.com/jfrancisco-tech/ANDROID-E-COMMERCE">
           <img src="https://img.shields.io/badge/VER_CÓDIGO-black?style=for-the-badge&logo=github" />
@@ -99,30 +67,79 @@ Me defino como un estudiante con **hambre de conocimiento**. Mi enfoque principa
     </td>
     <td width="50%" valign="top">
       <h3 align="center">
-        <a href="https://github.com/jfrancisco-tech/consulta_medica">🏥 Clínica Web</a>
+        <a href="https://github.com/jfrancisco-tech/INTEGRADORA-E-COMMERCE-">🌐 Luxor (Versión Web)</a>
+      </h3>
+      <p align="center">
+        <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" />
+        <img src="https://img.shields.io/badge/Web-Platform-blue?style=flat-square" />
+      </p>
+      <p><strong>Plataforma Web Integral.</strong> Versión de escritorio y panel administrativo que comparte base de datos e inventario con la App Android.</p>
+      <p align="center">
+        <a href="https://github.com/jfrancisco-tech/INTEGRADORA-E-COMMERCE-">
+          <img src="https://img.shields.io/badge/VER_CÓDIGO-black?style=for-the-badge&logo=github" />
+        </a>
+      </p>
+    </td>
+  </tr>
+
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center">
+        <a href="https://github.com/jfrancisco-tech/Black-box-Integradora">📦 Black Box (IoT/iOS)</a>
+      </h3>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white" />
+        <img src="https://img.shields.io/badge/IoT-Raspberry-C51A4A?style=flat-square" />
+      </p>
+      <p><strong>Sistema de Seguridad Inteligente.</strong> App nativa en iOS que monitorea temperatura, humedad y vibración en tiempo real con apertura remota.</p>
+      <p align="center">
+        <a href="https://github.com/jfrancisco-tech/Black-box-Integradora">
+          <img src="https://img.shields.io/badge/VER_CÓDIGO-black?style=for-the-badge&logo=github" />
+        </a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center">
+        <a href="https://github.com/jfrancisco-tech/ProyectoCajaFuerte">🔐 Caja Fuerte (IoT/Web) </a>
+      </h3>
+      <p align="center">
+        <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white" />
+        <img src="https://img.shields.io/badge/ESP32-Electronics-E7352C?style=flat-square" />
+      </p>
+      <p><strong>Hardware físico de seguridad.</strong> Construcción real con validación biométrica/numérica, alarmas y sensores conectados a internet.</p>
+      <p align="center">
+        <a href="https://github.com/jfrancisco-tech/ProyectoCajaFuerte">
+          <img src="https://img.shields.io/badge/VER_CÓDIGO-black?style=for-the-badge&logo=github" />
+        </a>
+      </p>
+    </td>
+  </tr>
+
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center">
+        <a href="https://github.com/jfrancisco-tech/consulta_medica">🏥 Consultorio Médico</a>
       </h3>
       <p align="center">
         <img src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white" />
         <img src="https://img.shields.io/badge/Node.js-Backend-339933?style=flat-square" />
       </p>
-      <p><strong>Gestión Médica Integral.</strong> Plataforma para la administración de citas, doctores y pacientes con roles de usuario y base de datos relacional.</p>
+      <p><strong>Gestión Médica Integral.</strong> Plataforma para la administración de citas, doctores y pacientes con roles de usuario y base de datos.</p>
       <p align="center">
         <a href="https://github.com/jfrancisco-tech/consulta_medica">
           <img src="https://img.shields.io/badge/VER_CÓDIGO-black?style=for-the-badge&logo=github" />
         </a>
       </p>
     </td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center" valign="top">
+    <td width="50%" valign="top">
       <h3 align="center">
-        <a href="https://github.com/jfrancisco-tech/Buscaminas">💣 Buscaminas iOS</a>
+        <a href="https://github.com/jfrancisco-tech/Buscaminas">💣 Buscaminas (iOS)</a>
       </h3>
       <p align="center">
         <img src="https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white" />
         <img src="https://img.shields.io/badge/Game-Logic-blue?style=flat-square" />
       </p>
-      <p><strong>Recreación del clásico.</strong> Lógica completa de descubrimiento de minas, temporizador y contadores optimizados nativamente para pantallas táctiles.</p>
+      <p><strong>Recreación del clásico.</strong> Videojuego nativo con lógica matemática de matrices, recursividad y assets personalizados.</p>
       <p align="center">
         <a href="https://github.com/jfrancisco-tech/Buscaminas">
           <img src="https://img.shields.io/badge/VER_CÓDIGO-black?style=for-the-badge&logo=github" />
@@ -134,5 +151,5 @@ Me defino como un estudiante con **hambre de conocimiento**. Mi enfoque principa
 
 ---
 <div align="center">
-  <p><i>"Transformando código en soluciones reales."</i></p>
+  <p><i></i></p>
 </div>
